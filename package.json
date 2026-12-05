@@ -1,0 +1,16 @@
+{
+  "name": "labpulse",
+  "version": "0.4.0",
+  "description": "LabPulse by Afribiolink Scientific: free lab inventory and QR labels that work offline, with optional encrypted sync between phones.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "Afribiolink Academy",
+  "homepage": "https://afribiolinks.com"
+}
